@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="theme-color" content="#ffe4f6">
+ <title>Happy 19th Birthday, Namrata!</title>
+ <link rel="preload" href="fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="preload" href="fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="stylesheet" href="style.css">
+ <link rel="stylesheet" href="simple.css">
+ <link rel="stylesheet" href="interactions.css">
+ <link rel="stylesheet" href="categories.css">
+ <link rel="stylesheet" href="colorful.css">
+ <link rel="stylesheet" href="camera.css">
+ <link rel="stylesheet" href="finishing.css">
+ <link rel="stylesheet" href="whiteboard.css">
+ <link rel="stylesheet" href="printer.css">
+ <link rel="stylesheet" href="video-reel.css">
+ <link rel="stylesheet" href="letter.css">
+ <script defer src="art.js"></script>
+ <script defer src="cake.js"></script>
+ <script defer src="surprises.js"></script>
+ <script defer src="media.js"></script>
+ <script defer src="photo-sizes.js"></script>
+ <script defer src="photo-tools.js"></script>
+ <script defer src="simple.js"></script>
+ <script defer src="interactions.js"></script>
+ <script defer src="categories.js"></script>
+ <script defer src="finishing.js"></script>
+ <script defer src="whiteboard.js"></script>
+ <script defer src="party.js"></script>
+ <script defer src="video-reel.js"></script>
+</head>
+<body>
+ <main id="party">
+  <canvas id="decor" aria-hidden="true"></canvas>
+  <button id="sound" type="button" aria-label="Party sounds" aria-pressed="false" title="Turn sounds on"><span class="speaker" aria-hidden="true"><i></i></span></button>
+  <section id="hello" aria-label="Birthday greeting">
+   <h1><span class="happy">Happy</span><span class="birthday">Birthday</span><span class="name">Namrata!<canvas id="flourish" aria-hidden="true"></canvas></span></h1>
+   <button class="primary" id="start"><span class="sparkles" aria-hidden="true"><i></i><i></i><i></i></span>Make a wish</button>
+   <p class="birthday-date">Nineteen looks good on you.<br>11 December 2026</p>
+  </section>
+  <div id="toys" aria-label="Birthday surprises" role="group">
+   <button id="balloons" title="Pop the balloons" aria-label="Pop the balloons"><canvas aria-hidden="true"></canvas></button>
+   <button id="gift" title="Open your birthday note" aria-label="Open your birthday note"><canvas aria-hidden="true"></canvas><span class="tag">Open me!</span></button>
+   <button id="ginger" title="Send Namrata some love" aria-label="Send Namrata some love"><canvas aria-hidden="true"></canvas></button>
+   <button id="silver" title="Celebrate with Namrata" aria-label="Celebrate with Namrata"><canvas aria-hidden="true"></canvas></button>
+   <span id="reaction" role="status"></span>
+  </div>
+  <section id="ritual" hidden aria-label="Birthday cake">
+   <button id="back" aria-label="Return to birthday greeting"><span aria-hidden="true"></span></button>
+   <h2 id="heading" tabindex="-1"></h2><p id="hint"></p>
+   <button id="cake" aria-describedby="hint" type="button"><canvas id="drawing" width="600" height="420" aria-hidden="true"></canvas></button>
+   <div id="below"><p id="count" role="status" aria-atomic="true"></p><button id="replay" class="primary" hidden>Open the memories</button></div>
+  </section>
+  <canvas id="confetti" aria-hidden="true"></canvas><div id="effects" aria-hidden="true"></div>
+  <dialog id="note" aria-labelledby="noteTitle">
+   <button id="closeNote" aria-label="Close birthday note" autofocus>×</button>
+   <div class="paperHeart" aria-hidden="true"></div><h2 id="noteTitle">Dear Namrata,</h2>
+   <p>I hope this year gives you more days that end with “my cheeks hurt from laughing.”</p><p>And the biggest slice of cake, obviously.</p><strong>Happy birthday!</strong>
+  </dialog>
+ </main>
+ <main id="universe" hidden>
+  <nav class="memory-nav" aria-label="Photo collections">
+   <a class="memory-logo" href="#memoriesTop">Namrata / 19</a>
+   <div class="memory-links"><a href="#her">Just her</a><a href="#together">Us</a><a href="#friends">Friends</a><a href="#moments">Little things</a><a href="#videos">Videos</a></div>
+   <button id="returnCake" type="button">Back to cake</button>
+  </nav>
+  <header id="memoriesTop" class="memory-cover">
+   <div class="cover-text">
+    <p class="eyebrow">For Namrata · 11 December 2026</p>
+    <h1>The good days.<em>With you.</em></h1>
+    <p>You, us, our friends, and all the little moments in between.</p>
+    <span class="character happy" role="img" aria-label="Illustrated Namrata smiling and waving"><img src="namrata-expressions.png" alt=""></span>
+   </div>
+   <div class="cover-photo-cluster"><figure class="cover-photo-simple"><img src="previews/IMG_20260915_141646085.jpg.webp" alt="Namrata smiling at the camera"><figcaption>nineteen looks good on you.</figcaption></figure><figure class="cover-side-photo"><img src="previews/IMG_20260730_141113228.jpg.webp" alt="A shared memory with Namrata"><figcaption>us, being us.</figcaption></figure><span class="nineteen-badge">nineteen<br><strong>19</strong><br>11.12.26</span></div>
+  </header>
+  <section id="flipbook" class="interaction-section">
+   <div class="interaction-heading"><div><p class="eyebrow">Ready, Namrata?</p><h2>One click. A good memory.</h2><p>Press the shutter and watch a portrait print.</p></div><span class="character excited" role="img" aria-label="Namrata looking excited"><img src="namrata-expressions.png" alt=""></span></div>
+   <div class="camera-layout">
+    <div class="camera-wrap"><button id="cameraShutter" class="camera" type="button" aria-label="Take a memory photo"><img class="camera-real" src="real-camera.webp" alt="Silver and black vintage camera"><span class="camera-body" aria-hidden="true"><span class="camera-flash"></span><span class="camera-lens"><span class="shutter-leaf"></span></span></span></button><p>Tap the camera to take a photo.</p></div>
+    <div class="camera-print-area"><div class="memory-printer" aria-hidden="true"><span class="printer-indicator"></span><span class="printer-label">MEMORY PRINTER</span><span class="printer-slot"></span></div><div id="cameraPrint"></div><p id="cameraStatus" role="status">Your portrait will print here.</p></div>
+   </div>
+  </section>
+  <section id="surprisePhotos" class="interaction-section">
+   <div class="interaction-heading"><div><p class="eyebrow">A little surprise</p><h2>Let a memory fall.</h2><p>Tap the empty space and watch a photo drop.</p></div><span class="character happy" role="img" aria-label="Namrata smiling"><img src="namrata-expressions.png" alt=""></span></div>
+   <div class="pop-board" id="popBoard"><button type="button" id="popMemory">Show me a memory</button><p id="popStatus" class="sr-only" role="status"></p></div>
+   <button type="button" id="resetPops" class="text-control">Start again</button>
+  </section>
+  <section class="friend-letter-section" id="letter" aria-labelledby="friendLetterTitle">
+   <div class="letter-intro"><p class="eyebrow">Before the photos</p><h2 id="friendLetterTitle">A little note.<br>From your best friend.</h2><p>Uni came with assignments.<br>At least it also came with you.</p></div>
+   <details class="friend-envelope">
+    <summary><span class="envelope-flap" aria-hidden="true"></span><span class="envelope-address">For Namrata<span>A birthday note, just for you.</span></span><span class="envelope-seal" aria-hidden="true">19</span><span class="envelope-action"><span class="when-closed">Tap to open your letter</span><span class="when-open">Fold it back up</span><span aria-hidden="true">↗</span></span></summary>
+    <article class="friend-letter" aria-label="Birthday letter from your best friend">
+     <p class="letter-date">11 December 2026 · Your nineteenth</p>
+     <h3>Happy 19th, Namrata!</h3>
+     <p>I came to uni expecting classes, assignments and a little chaos, but I also found my best friend—you. From random conversations to laughing over the stupidest things, you’ve made uni so much more fun.</p>
+     <p>Thanks for listening to my nonsense, putting up with me and bringing plenty of your own nonsense too. I’m really glad we became friends. Here’s to more memories, inside jokes and surviving uni together.</p>
+     <p>Have the happiest birthday, bestie!</p>
+     <p class="letter-signature">Your uni best friend.</p>
+    </article>
+   </details>
+  </section>
+  <section class="memory-section" id="her"><div class="memory-section-header"><div><h2>Just Namrata.</h2><p>The smiles, the expressions, the very Namrata moments.</p></div><span class="character happy" role="img" aria-label="Namrata smiling"><img src="namrata-expressions.png" alt=""></span></div><div class="simple-gallery" data-group="her"></div></section>
+  <section class="memory-section" id="together"><div class="memory-section-header"><div><h2>The two of us.</h2><p>Some of my favourite days have you in them.</p></div><span class="character thoughtful" role="img" aria-label="Namrata looking thoughtful"><img src="namrata-expressions.png" alt=""></span></div><div class="simple-gallery" data-group="together"></div></section>
+  <section class="memory-section" id="friends"><div class="memory-section-header"><div><h2>Our people.</h2><p>The group photos. The good days. Everyone in one place.</p></div><span class="character excited" role="img" aria-label="Namrata excited"><img src="namrata-expressions.png" alt=""></span></div><div class="simple-gallery" data-group="friends"></div></section>
+  <section class="memory-section" id="moments"><div class="memory-section-header"><div><h2>The little things.</h2><p>Not every memory needs an occasion.</p></div><span class="character thoughtful" role="img" aria-label="Namrata remembering a little moment"><img src="namrata-expressions.png" alt=""></span></div><div class="simple-gallery" data-group="moments"></div></section>
+  <section class="video-section" id="videos"><h2>Press play.</h2><p>Some memories are better with the sound on.</p><div class="simple-videos"></div></section>
+  <footer class="memory-final"><span class="character sad" role="img" aria-label="Namrata holding a heart with a little sad expression"><img src="namrata-expressions.png" alt=""></span><h2>Already over?</h2><p>Good thing we can watch it all again.<br>Happy 19th birthday, Namrata.</p><button id="restartMemories" type="button">Back to the beginning</button><small>Made for you · 11 December 2026</small></footer>
+ </main>
+ <dialog id="photoViewer" aria-label="Photo viewer"><button id="viewerClose" aria-label="Close photo">×</button><button id="viewerPrev" aria-label="Previous photo">‹</button><figure><div id="viewerFrame"><img id="viewerImage" alt=""></div><figcaption id="viewerCaption"></figcaption></figure><button id="viewerNext" aria-label="Next photo">›</button></dialog>
+</body>
+</html>

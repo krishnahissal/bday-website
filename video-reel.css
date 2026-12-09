@@ -1,0 +1,18 @@
+.memory-television{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 100px;gap:24px;width:min(100%,1000px);margin:76px auto 0;padding:26px;background:#417b78;border:4px solid #24494c;border-radius:34px;box-shadow:inset 0 3px 0 #8fc0ad,0 12px 0 #24494c,0 20px 0 #b5c5c3;isolation:isolate}
+.memory-television::before{content:'';position:absolute;width:95px;height:60px;border-left:5px solid #24494c;border-right:5px solid #24494c;left:calc(50% - 48px);top:-62px;transform:perspective(100px) rotateX(-24deg);z-index:-1}
+.memory-television::after{content:'';position:absolute;inset:auto 12% -27px;height:18px;border-left:18px solid #24494c;border-right:18px solid #24494c;z-index:-1}
+.simple-videos.auto-video-reel{position:relative;display:block;width:100%;height:auto;aspect-ratio:16/10;min-height:330px;margin:0;padding:0;overflow:hidden;cursor:default;border-radius:30px;background:#172b31;perspective:1400px;border:12px solid #efe4c8;outline:3px solid #24494c;touch-action:pan-y}
+.video-reel-face{position:absolute;inset:0;backface-visibility:hidden;transform-origin:center;overflow:hidden;background:#172b31;will-change:transform,opacity}
+.video-reel-face[hidden]{display:none}
+.auto-video-reel .video-reel-face video{display:block;width:100%;height:100%;max-height:none;object-fit:contain;border:0;border-radius:0;background:#172b31;pointer-events:none}
+.auto-video-reel video::-webkit-media-controls{display:none!important}
+.television-panel{display:flex;flex-direction:column;align-items:center;gap:20px;padding:8px 0;color:#fff1d1}
+.television-brand{font:800 11px/1.8 Montserrat,sans-serif;letter-spacing:2px;text-align:center}
+.television-dial{position:relative;width:60px;height:60px;flex-shrink:0;border:6px solid #24494c;border-radius:50%;background:#efe4c8;box-shadow:2px 4px 0 #315b5d}
+.television-dial::after{content:'';position:absolute;top:5px;left:20px;width:5px;height:31px;border-radius:2px;background:#417b78;transform:rotate(35deg)}
+.television-dial.small{width:46px;height:46px;border-width:5px}.television-dial.small::after{left:15px;top:5px;height:23px;transform:rotate(-40deg)}
+.television-speaker{display:grid;align-content:center;gap:6px;width:65px;flex:1;min-height:55px}.television-speaker i{height:3px;border-radius:4px;background:#24494c}
+.television-live{display:flex;gap:7px;align-items:center;font:800 8px Montserrat,sans-serif;letter-spacing:1px;white-space:nowrap}.television-live i{width:7px;height:7px;background:#ffd389;border-radius:50%;box-shadow:0 0 0 3px #24494c}
+.television-caption{text-align:center;margin:40px 0 0!important;font:700 10px/1.6 Montserrat,sans-serif!important;letter-spacing:2px;color:#24494c}
+@media(max-width:650px){.memory-television{grid-template-columns:minmax(0,1fr) 43px;gap:12px;padding:14px 10px 14px 14px;border-radius:23px;border-width:3px;margin-top:65px;box-shadow:inset 0 2px 0 #8fc0ad,0 8px 0 #24494c,0 14px 0 #b5c5c3}.simple-videos.auto-video-reel{min-height:290px;border-width:7px;border-radius:22px}.television-panel{gap:17px;padding:5px 0}.television-brand{font-size:7px;letter-spacing:.6px}.television-dial{width:36px;height:36px;border-width:4px}.television-dial::after{left:12px;top:4px;width:4px;height:20px}.television-dial.small{width:29px;height:29px;border-width:3px}.television-dial.small::after{left:10px;top:3px;width:3px;height:16px}.television-speaker{width:31px}.television-live{font-size:6px;letter-spacing:0;gap:4px}.television-live i{width:5px;height:5px}.television-caption{font-size:8px!important;letter-spacing:1px}}
+@media(prefers-reduced-motion:reduce){.video-reel-face{will-change:auto}}

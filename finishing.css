@@ -1,0 +1,37 @@
+.birthday-ribbon{position:absolute;top:32px;left:50%;z-index:2;transform:translateX(-50%) rotate(-3deg);padding:10px 24px;background:#d96076;color:#fff7e9;font:700 23px/1 Caveat,cursive;pointer-events:none;white-space:nowrap;box-shadow:0 4px 0 #ad465d}
+.birthday-ribbon:before,.birthday-ribbon:after{content:'';position:absolute;z-index:-1;top:7px;width:29px;height:100%;background:#bc4e66}
+.birthday-ribbon:before{left:-21px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,24% 50%)}
+.birthday-ribbon:after{right:-21px;clip-path:polygon(0 0,100% 0,76% 50%,100% 100%,0 100%)}
+.interaction-heading .eyebrow{display:inline-block;padding:8px 17px 8px 11px;background:#d96b79;color:#fff9ef;clip-path:polygon(0 0,100% 0,95% 50%,100% 100%,0 100%);font-size:10px;letter-spacing:.1em}
+.video-ribbon{display:inline-block;margin:0 0 18px;padding:9px 25px 9px 16px;background:#416891;color:#fff7e9;font:700 23px Caveat,cursive;clip-path:polygon(0 0,100% 0,94% 50%,100% 100%,0 100%)}
+.look-controls{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:0 0 20px}
+.look-label{font-size:10px;text-transform:uppercase;letter-spacing:.1em;margin-right:5px;font-weight:700}
+.look-controls button{min-height:40px;padding:9px 13px;border:1px solid #55596960;border-radius:5px;background:#fff8ed99;font-size:11px;color:#454858}
+.look-controls button[aria-pressed=true]{background:#46556e;color:#fff7eb;border-color:#46556e}
+.simple-gallery{position:relative;background-color:#323840;border-radius:6px;padding-top:25px!important;padding-bottom:28px!important;background-image:repeating-linear-gradient(90deg,#f9edda 0 10px,transparent 10px 26px),repeating-linear-gradient(90deg,#f9edda 0 10px,transparent 10px 26px);background-size:100% 7px,100% 7px;background-position:0 6px,0 calc(100% - 6px);background-repeat:no-repeat}
+.simple-gallery .simple-photo .photo-date{color:#f8edda;padding-left:5px;font-size:10px}
+.film-transition{position:absolute;pointer-events:none;z-index:4;overflow:hidden}
+.film-transition i{position:absolute;left:0;right:0;height:50%;background:#232a35}
+.film-transition i:first-child{top:0}.film-transition i:last-child{bottom:0}
+.memory-section,.interaction-section{position:relative}
+[data-look=soft] .simple-photo img,[data-look=soft] .printed-photo img,[data-look=soft] .pop-photo img{filter:saturate(.86) brightness(1.05) contrast(.96)}
+[data-look=film] .simple-photo img,[data-look=film] .printed-photo img,[data-look=film] .pop-photo img{filter:sepia(.2) saturate(.86) contrast(1.06)}
+[data-look=bw] .simple-photo img,[data-look=bw] .printed-photo img,[data-look=bw] .pop-photo img{filter:grayscale(1) contrast(1.04)}
+.simple-photo img,.printed-photo img,.pop-photo img{transition:opacity 300ms ease,filter 900ms ease}
+.pop-board{border:10px solid #343b44!important;border-radius:8px!important;box-shadow:0 9px 0 #b99e8f;background:#fffaf1!important}
+.pop-board:before,.pop-board:after{content:'';position:absolute;top:0;bottom:0;width:6px;background:repeating-linear-gradient(to bottom,#c9baaa 0 9px,transparent 9px 26px);pointer-events:none}
+.pop-board:before{left:3px}.pop-board:after{right:3px}
+.printed-photo:after{content:'a good day, kept.';display:block;font:700 19px Caveat,cursive;color:#786c62;margin-top:8px}
+.printed-photo{padding-bottom:35px}
+.pet-lane{position:relative;height:92px;min-height:92px;margin-top:10px;overflow:hidden;pointer-events:none;isolation:isolate;border-bottom:1px dashed #8e9d8c70}
+.walking-pet{position:absolute;left:0;bottom:7px;width:112px;height:76px;transform-origin:center}
+.walking-pet svg{display:block;width:100%;height:100%;overflow:visible}
+.pet-leg{transform-box:fill-box;transform-origin:50% 0;animation:pet-step .55s ease-in-out infinite alternate}
+.pet-leg:nth-child(2n){animation-delay:-.55s}
+.pet-body{animation:pet-bob .55s ease-in-out infinite alternate}
+.pet-lane:not(.pet-visible) .pet-leg,.pet-lane:not(.pet-visible) .pet-body{animation-play-state:paused}
+@keyframes pet-step{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
+@keyframes pet-bob{from{transform:translateY(0)}to{transform:translateY(-1.3px)}}
+@media(max-width:650px){.birthday-ribbon{top:190px;font-size:20px;padding:9px 16px}.look-controls{gap:6px}.look-controls button{font-size:10px;padding:8px 11px;min-height:40px}.look-label{flex-basis:100%;font-size:9px;margin-bottom:2px}.pet-lane{height:84px;min-height:84px}.walking-pet{width:96px;height:65px}.pop-board{border-width:7px!important}}
+@media(prefers-reduced-motion:reduce){.pet-leg,.pet-body{animation:none}}
+@media(prefers-reduced-motion:reduce){.simple-photo img,.printed-photo img,.pop-photo img{transition:none}}

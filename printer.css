@@ -1,0 +1,23 @@
+.camera-print-area{padding:30px 12px 18px;justify-content:flex-start;gap:0}
+.memory-printer{position:relative;width:min(96%,330px);height:82px;flex-shrink:0;background:#f3c2c6;border:3px solid #5c6074;border-radius:17px 17px 8px 8px;box-shadow:0 6px 0 #d5a5b0;z-index:2}
+.memory-printer:before{content:'';position:absolute;left:12px;right:12px;top:9px;height:12px;background:#fce6dd;border-radius:8px}
+.printer-label{position:absolute;left:18px;top:32px;font:800 9px Montserrat,sans-serif;letter-spacing:.16em;color:#55556b}
+.printer-indicator{position:absolute;right:20px;top:32px;width:9px;height:9px;border-radius:50%;background:#70bca3;border:1px solid #538775}
+.printer-slot{position:absolute;bottom:-2px;left:8%;right:8%;height:12px;background:#414758;border:2px solid #74778a;border-radius:4px;box-shadow:inset 0 3px #252a36}
+#cameraPrint{position:relative;display:block;width:min(82%,260px);height:355px;min-height:355px;overflow:hidden;align-self:center;padding:0;margin-top:0;isolation:isolate}
+#cameraPrint:before{content:'';position:absolute;left:0;right:0;top:0;height:7px;box-shadow:inset 0 5px 5px #323e4c35;z-index:2;pointer-events:none}
+#cameraPrint .printed-photo{display:block;width:100%;height:340px;margin:0 auto;padding:11px 11px 31px;border:1px solid #e0d5c4;border-top:0;border-radius:1px;box-shadow:0 5px 10px #4a475c17;will-change:transform}
+#cameraPrint .printed-photo>img{width:100%;height:100%;object-fit:contain}
+.printed-photo:after{font-size:18px;margin-top:6px}
+.memory-printer.is-printing .printer-indicator{animation:printer-blink .4s steps(2,end) infinite}
+@keyframes printer-blink{50%{opacity:.3}}
+#cameraStatus{font-size:22px;min-height:57px;padding:13px 8px;margin:0;max-width:320px}
+@media(max-width:650px){
+ .camera-print-area{padding-top:24px;padding-bottom:10px}
+ .memory-printer{height:75px;width:95%}
+ #cameraPrint{width:82%;height:330px;min-height:330px}
+ #cameraPrint .printed-photo{height:315px}
+ .printer-label{font-size:8px;letter-spacing:.1em}
+ #cameraStatus{font-size:20px}
+}
+@media(prefers-reduced-motion:reduce){.memory-printer.is-printing .printer-indicator{animation:none}#cameraPrint .printed-photo{will-change:auto}}
